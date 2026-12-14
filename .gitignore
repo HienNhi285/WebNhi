@@ -1,0 +1,26 @@
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
+
+# Environment secrets and local build artifacts
+.env
+.env.*
+.env-setup-*
+!.env.example
+node_modules/
+.venv/
+.next/
+.next-dev/
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.gstack/
+backend/logs/
+.secrets/
+.tools/
+backups/
+supabase/.temp/
+.coverage
+coverage.xml
+bandit-report.json
+.scannerwork/
